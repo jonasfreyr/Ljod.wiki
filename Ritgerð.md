@@ -10,40 +10,40 @@ Tómas virkar eins og mikilvæg aukapersóna í sögunum og er hann ekki oft umr
 ### Anna
 Anna er líkt eins og Tómas mikilvæg aukapersóna í sögunum sem fær bara örfáar sögur um sig og flest allar eru um hana að hugsa um Adam sem er strákur í áttunda bekk.
 
-Ljóðin í bókinni eru oft ekki um það mikilvæga hluti en hafa djúpar pælingar um þá. til dæmis það er ljóð um að klína hor undir borð. Ljóðin láta mann pæla í hversdags hlutum sem eru í kringum mann. Þegar maður les ljóðin í fyrsta skipti verður maður smá ruglingslegur yfir orðafari og innihaldi ljóðanna en þegar maður pælir aðeins í þeim þá tengist maður við þau. Ljóðin eru öll óformleg, ekkert rím eða stuðlar og höfuðstafi. Ljóðin er líka oftast í beinu máli og eru þau flest frekar stutt. Oftast eru fleiri en ein erindi og notar greiningarmerki þar sem á við. Það kemur nokkur sinnum endurtekningar fram í ljóðunum til að það íkja innihalds ljóðsins t.d í ljóðinu Ofurstirni á blaðsíðu 20 - 21.
-Þau eru búin að vinna verkefni
-Um Noreg
-og eru búin að spila
-tölvuspil
-og nú standa þau við hliðið
-og Anna segir:
-Rosalega eru stjörnurnar margar.
-Hugsaðu þér, ef lifandi verur
-eru þarna uppi.
-Er það ekki frábær hugmynd?
-
-Nei, segir Tómas.
-Það eru engar lifandi verur þarna uppi.
-Það hefur ekki verið sannað.
-
-Þau standa um stund
-og stara upp í loftið.
-
-Hugsaðu þér, ef EKKI eru
-lifandi verur þarna uppi.
-segir Anna.
-þá er allt þetta,
-allar stjörnurnar
-**og vetrabrautinar**
-**og svarthólin**
-**og pláneturnar**
-**og tunglin**
-**og sólblettirnir**
-**og ofurstirnin...**
-Þá er allt þetta
-bara þarna
-til þess að við getum
-staðið hérna
-og horft á það
+Ljóðin í bókinni eru oft ekki um það mikilvæga hluti en hafa djúpar pælingar um þá. til dæmis það er ljóð um að klína hor undir borð. Ljóðin láta mann pæla í hversdags hlutum sem eru í kringum mann. Þegar maður les ljóðin í fyrsta skipti verður maður smá ruglingslegur yfir orðafari og innihaldi ljóðanna en þegar maður pælir aðeins í þeim þá tengist maður við þau. Ljóðin eru öll óformleg, ekkert rím eða stuðlar og höfuðstafi. Ljóðin er líka oftast í beinu máli og eru þau flest frekar stutt. Oftast eru fleiri en ein erindi og notar greiningarmerki þar sem á við. Það kemur nokkur sinnum endurtekningar fram í ljóðunum til að það íkja innihalds ljóðsins t.d í ljóðinu Ofurstirni á blaðsíðu 20 - 21.<br>
+Þau eru búin að vinna verkefni<br>
+Um Noreg<br>
+og eru búin að spila<br>
+tölvuspil<br>
+og nú standa þau við hliðið<br>
+og Anna segir:<br>
+Rosalega eru stjörnurnar margar.<br>
+Hugsaðu þér, ef lifandi verur<br>
+eru þarna uppi.<br>
+Er það ekki frábær hugmynd?<br>
+<br>
+Nei, segir Tómas.<br>
+Það eru engar lifandi verur þarna uppi.<br>
+Það hefur ekki verið sannað.<br>
+<br>
+Þau standa um stund<br>
+og stara upp í loftið.<br>
+<br>
+Hugsaðu þér, ef EKKI eru<br>
+lifandi verur þarna uppi.<br>
+segir Anna.<br>
+þá er allt þetta,<br>
+allar stjörnurnar<br>
+**og vetrabrautinar**<br>
+**og svarthólin**<br>
+**og pláneturnar**<br>
+**og tunglin**<br>
+**og sólblettirnir**<br>
+**og ofurstirnin...**<br>
+Þá er allt þetta<br>
+bara þarna<br>
+til þess að við getum<br>
+staðið hérna<br>
+og horft á það<br>
 Er það ekki frábær hugmynd?
  
