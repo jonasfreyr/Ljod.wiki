@@ -10,5 +10,4 @@ Tómas virkar eins og mikilvæg aukapersóna í sögunum og er hann ekki oft umr
 ### Anna
 Anna er líkt eins og Tómas mikilvæg aukapersóna í sögunum sem fær bara örfáar sögur um sig og flest allar eru um hana að hugsa um Adam sem er strákur í áttunda bekk.
 
-Ljóðin í bókinni eru oft ekki um það mikilvæga hluti en hafa djúpar pælingar um þá. til dæmis það er ljóð um að klína hor undir borð. Ljóðin láta mann pæla í hversdags hlutum sem eru í kringum mann. 
-
+Ljóðin í bókinni eru oft ekki um það mikilvæga hluti en hafa djúpar pælingar um þá. til dæmis það er ljóð um að klína hor undir borð. Ljóðin láta mann pæla í hversdags hlutum sem eru í kringum mann. Þegar maður les ljóðin í fyrsta skipti verður maður smá ruglingslegur yfir orðafari og innihaldi ljóðanna en þegar maður pælir aðeins í þeim þá tengist maður við þau.
