@@ -1,6 +1,13 @@
 <h1>Græna Slumman og önnur ljóð Strákar og Stelpur innst inní </h1>
 Græna Slumman er ljóðabók eftir Thorstein Thomsen og var okkar útgáfa gefin út árið 2004. Í bókinni eru 48 skemmtilegar og fyndnar ljóða vísur um unglinga sem eru að fara í gegnum skóla tímabilið. Ljóðin fjalla um vandamál, sorg og gleði sem unglingarnir fara í gegnum og þurfa að kljást við. Höfundurinn skrifar ljóðin sín á skemmtilegan og einfaldan hátt svo að flest allir lesendur geti skilið textan. Skáldið tala í einu af ljóðunum um að það þyrfti ekki að skrifa ljóð á formlegan hátt og að hann fannst flott að skrifa það á óformlegan hátt. Sum ljóð eru af einelti, ástarsorg, fötlun og samskipta vandamál unglinga. Skáldið skrifar ljóð sín þannig að sem flestir geta tengt sig við þau. Í bókinni er haldið við sömu persónunum og mætti segja að bókin væri ein saga í ljóða formi. Persónurnar eru Siggi Stóri, Fúsi Feiti, Anna, Tómas og Georg.
 
-### Fúsi
+### Siggi Stóri
+Siggi Stóri mætti segja að hann væri aðal persónan í bókinni og er hann í flest öllum ljóðum. Hann vandræða unglingur og er oft að rífast við stærðfræði kennarann. Siggi er oft að hugsa um einherjar djúpar pælingar.
+### Fúsi Feiti
+Fúsi er næstur í röð eftir Sigga um að vera miklivæg persóna og er hann líka smá vandræða unglingur. Fúsi reynir að sýnast vera "töff" gæi með því að vera reykja og hrækja. Fúsa er líka oft strítt af t.d Tómasi fyrir að vera feitur.
+### Tómas
+Tómas virkar eins og mikilvæg aukapersóna í sögunum og er hann ekki oft umræðan í þeim. Tómas er venjulegur strákur í skólanum en getur verið frekar leiðinlegur. Tómasi finnst gaman að stríða öðrum krökkum t.d Fúsa.
+### Anna
+Anna er líkt eins og Tómas mikilvæg aukapersóna í sögunum sem fær bara örfáar sögur um sig og flest allar eru um hana að hugsa um Adam sem er strákur í áttunda bekk.
 
 
