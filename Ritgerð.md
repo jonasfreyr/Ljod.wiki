@@ -86,7 +86,7 @@ hræddum augum.<br>
 Við völdum þetta ljóð því höfundurinn sýnir smá grimmd í fyrri erindum en í seinasta erindi sýnir hann smá samúð.
 Þetta ljóð er ekki með höfuðstafi, rím, endurtekningar, myndmál, eða vínsanir og tákn. Ljóðið er heldur bara allt í beinni mynd.<br>
 <br>
-*Heimildaskrá*
+# Heimildaskrá
 Mbl - https://www.mbl.is/greinasafn/grein/836857/<br>
 Bókmentaborgin - https://bokmenntaborgin.is/bok/graena-slumman-og-onnur-ljod-stelpur-og-strakar-innst-inni<br>
 Græna slumman og önnur ljóð stelpur og strákar innst inni - bókin
