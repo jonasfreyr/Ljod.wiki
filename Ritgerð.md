@@ -71,7 +71,7 @@ tíu ára gamall.<br>
 á hann við sjúkrabíl.<br>
 Þegar hann segir luvé<br>
 á hann við flugvél<br>
-ÞAð er af því hann er vangefinn<br>
+Það er af því hann er vangefinn<br>
 og hefur þessa stóru tungu.<br>
 <br>
 Georg elskar heiminn.<br>
@@ -83,3 +83,5 @@ hræddum augum.<br>
 Þú skalt klappa honum á öxlina og segja "HÆ."<br>
 Þá skaltu sjá hvað hann verður glaður.<br>
 <br>
+Við völdum þetta ljóð því höfundurinn sýnir smá grimmd í fyrri erindum en í seinasta erindi sýnir hann smá samúð.
+Þetta ljóð er ekki með höfuðstafi, rím, endurtekningar, myndmál, eða vínsanir og tákn. Ljóðið er heldur bara allt í beinni mynd.
