@@ -50,10 +50,36 @@ staðið hérna<br>
 og horft á það<br>
 Er það ekki frábær hugmynd?<br>
 <br>
-Ljóðin í bókinni tengjast frekar best við Ný-rómantík vegna þess að ljóðin fjalla mikið um tilfinningar einstaklingsins. t.d í ljóðinu
-<br> Gæfuhringur Fúsa feita <br>
+Ljóðin í bókinni tengjast frekar best við Ný-rómantík vegna þess að ljóðin fjalla mikið um tilfinningar einstaklingsins. t.d í ljóðinu<br>
+<br> 
+Gæfuhringur Fúsa feita <br>
+<br>
 Fúsa feita var ekki strítt <br>
 eins mikið<br>
 eftir að hann barði Tómas<br>
 <br>
-Í ljóðum á undan er talað um þegar Fúsa er strítt og þegar hann barði Tómas en eftir þetta var ekki tala mikið um það. Þetta ljóð segir mikið um tilfinningar Fúsa og þess vegna notum við það sem dæmi.
+Í ljóðum á undan er talað um þegar Fúsa er strítt og þegar hann barði Tómas en eftir þetta var ekki tala mikið um það. Þetta ljóð segir mikið um tilfinningar Fúsa og þess vegna notum við það sem dæmi.<br>
+<br>
+Georg
+Georg er tíu ára.<br>
+Tungan hans er risastór<br>
+Hún hentar þriggja og hálfs metra manni.<br>
+En Georg er lítill mongólíti<br>
+tíu ára gamall.<br>
+<br>
+Þegar hann segir júrabíl<br>
+á hann við sjúkrabíl.<br>
+Þegar hann segir luvé<br>
+á hann við flugvél<br>
+ÞAð er af því hann er vangefinn<br>
+og hefur þessa stóru tungu.<br>
+<br>
+Georg elskar heiminn.<br>
+ef þú rekst á hann<br>
+í gulum strætó<br>
+á ringinardegi<br>
+þá skaltu ekki kíkja á hann<br>
+hræddum augum.<br>
+Þú skalt klappa honum á öxlina og segja "HÆ."<br>
+Þá skaltu sjá hvað hann verður glaður.<br>
+<br>
